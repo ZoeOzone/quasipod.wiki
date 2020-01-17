@@ -1,1 +1,3 @@
-![](https://photos.google.com/search/flower/photo/AF1QipNdhwqoJ8d-rQDJ66kuLljEs8MCgJ_ayEAIzFzd)
+pic.twitter.com/dFIo4LZyTy
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">nothing is ever <a href="https://t.co/dFIo4LZyTy">pic.twitter.com/dFIo4LZyTy</a></p>&mdash; ZOZANZI ♤☆♤ VIRAGO (@gadgetgreen) <a href="https://twitter.com/gadgetgreen/status/875601094881062912?ref_src=twsrc%5Etfw">June 16, 2017</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
